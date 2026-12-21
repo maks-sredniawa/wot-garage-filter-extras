@@ -1,5 +1,7 @@
 # Garage Filter Extras
 
+> **Moved.** Garage Filter Extras now lives in [wot-mods](https://github.com/maks-sredniawa/wot-mods/tree/main/mods/garage-filter-extras), with new versions, downloads and issues there. This repository is no longer updated.
+
 A World of Tanks mod that adds what the game's garage filters lack: hiding rented WoT Plus tanks, which the game always shows, and showing only tanks that are not premium.
 
 - **Hide rented tanks:** every rented tank leaves the garage carousel, WoT Plus and Clan Wars tanks included. The game already hides most rentals behind its own *Rented* toggle, but always shows WoT Plus tanks. While this is on, that toggle has no rented tanks to bring back.
